@@ -1,7 +1,7 @@
 ## Hi, I'm Haiqal 👋
 
-I build web apps and AI tools, from the interface down to the deployment.
-Lately I've been working with RAG, LLM evaluation and full-stack TypeScript.
+I like making small apps that fix something annoying in my day.
+For my studies I tested when AI makes things up and wrote code that makes music.
 
 **Portfolio:** [haiqal-portfolio-nu.vercel.app](https://haiqal-portfolio-nu.vercel.app)
 
