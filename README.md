@@ -1,7 +1,7 @@
 ## Hi, I'm Haiqal 👋
 
 I like making small apps that fix something annoying in my day.
-For my studies I tested when AI makes things up and wrote code that makes music.
+I tested when AI makes things up and wrote code that makes music for my studies.
 
 **Portfolio:** [haiqal-portfolio-nu.vercel.app](https://haiqal-portfolio-nu.vercel.app)
 
